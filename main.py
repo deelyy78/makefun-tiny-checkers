@@ -1,1 +1,113 @@
-import lzma,base64;exec(lzma.decompress(base64.b85decode('T>t<81poj4|NsC0{{S?bN@uuIJaga{C5=7cOIMz1%4B@YFs~U<Y@BoxDb(;;7J(YgcN>cPBgo_4KT2<%7Ao=j!ix_s$Qr(N2%CqLe=N`Cto*1hHgp}HRQdQ@V`>^2=-dYJXxb>h>8gg#-%x?-a}f6UWlN!|U~M9y&lA>Fjm24;{)`j`N_<D&U%4>)h-=y~StQ9Q3crJ8lSELrJXH>+MMOLqlVV`X5}O7yYggYe0QFn2Otlcdm^UwTIW}`wR+4+>!wWnRNn3B%g7lopPK6nqwvibg`cXz%j{BzzGk8u4gydU4t!QQ&#Zrs%%D<I#*aRJvHLJaiDeLTSLvnyM7!jlv^q{Wjjip*(9vTH^Lk?mVAgs0Qu*HacBq3b%hrV{C%8iw*lBZBq8YIBwV`W9A$<Va$f~N`6KgI$CX46(h&Bv02KI#Gg-_)AEhxGsTY>s8i75@moI27Sd<Rr_vhA;<cnjkibuM_{j@U(7LxCF;;<jB88lNSmAK@)TUt2HK;gg4vefB6Sk`{@C4p1|ASajxUm)~}*rh3`!EIqFRnOWq5(Wc_e~@PkeYf&mm2&|7yLdis0UWMvYhg&(HvFFPgw%Cc!>(LYd|0*Ex&>(hen)8iRj>D-~oJu*`!MUWUj$I9ydwHyWj@HgaH&Fh#U5q{)|NF#m$FLy<4LlBeBYd2L6&;s~2>KX>;`c0c3%4@J;u1u1ei7BRaD5%Iw+2HGNOFy@Y=B+>q#4%AL*8>#PBZKw8wS$a<{k6S*tpa0oLo>y$TgHoX_2jrJ^5he;O1|nvoESWBlZB}no#zgH*rw(wui!!GbVd$>%_NS$jyE5O0iOV~?z&<}GywajS+%(e@z*eZx&3H~2sh4v((z~j5Uj6qX(#t{gxfaDq`6#mvvq4o7?(2*&c2T{@*b1P4ryAi<JI5Jn^qy?8?aQcX>vcudmXBQg||q2d_c3^6DiI+rNLnfL!@ccvBv;~j=2Dr-^9KbIgry`1v5YQL?0UQn_=){{n|M~8S`6C(t8#!NZP4Y?&g}O;@p*l=Kwd2ZhB-!neJ|uIFWf}G`0%TE`sqt*j6OeBIL(2xK|TdnCoQ0iKzXSxbhARi2p91PL1&vDfj~AI7*Ba_n5BPi|=b+9dLYBNu#q3!k7d_Zrk1`W9Q-tFArWJ5n_+6zCA|BEZ2YvyzP^6g!}fMY1bg#3FzS>`6Kda7dGXB2#D_*#7)XJW`Rzl3w6%T4@86ezOKq}CRsDIHkq%lXA7`+PP6~OKm2t5ZFEq(@(5AGpN7aP1zs&QJs;}VAq0xVRD%u+`(5{<fw97)PbmW(ObefoI3dvlfqhwb(cN{PZIpcP$EtHHDJSBG%c7lmfJHNMT@WP@hCl2$h6alCdW7c4)r1ee)>MCSl}D(t@fQdz^yMH^Bqj{3K>LsDxlaB6xhd{UbruyCfy>j8Xq|Kc=!_}}0I)(Mu<tXvAF+SM&CWATwHX$aoBqu-%}xlp@$~Qjw6E-}6a@NQ{=-9fZ7l}OE4`^N1qZgW`$5?+Mo0x#(edyrH88YM-}BXdnpQJCH7>o-twP1^-HC70Jo*d!rvH%hYE#)TM&!ymv^vFuaa&kXO~hC+B5jv+_99XK8X>oAO`(GbYL07$uuK?oEZx|72!5D+f>T&<C@m)7wM(m=CWn(j*V>5tb|5LeW?7=^)NYSCgFB+Y*N5wkFO6Z=uIlGB7Fidh8OFSdA*Wm)Q%C5n7le|D)`drcqyTXM1lLAN+Nv;mx{A!~Vm`r*fXfX%#y-HMXX_?OO!PBKfgLE<EmTh{$VQJqq?&FW;>gu8t7l^ua6Ni8c}>omBP0~K#Kz^*AVZytQ~O7O5$cDl1Q(!rM6<D@IR#a_E}UvoZ6kJSQ;d4hUP%L{5oCeW%8y=aKyU{h)-%Ef(vw2$8*B|w?UT8<88?VXP;K*)<l=EGT25oPy^m}WiJ2k=0^UC3?D{xB8N4O%$GIDXhe97HJV&3`4&aqO3~;1ug7l>4np6daVOMGWmE+wf|3<#5Tb<*`ey$7y45opdt8}6--?W=`DNWlh!#j81Ye@A9;P`-&2+lTh+a*qKD9*r5EDoltpv5-y#*+M>7-?aQ!BH6llAJpq^MJr?9PMm&I#gaD6!VZWM@dc%Ri8#^MA)8mJv=Wp<BOwe-mdCY2QAWt5`Is=Le<WNp*z;`drIEUd|h*tk^qjT$XJCbW(Ir?0I*}^$`HA5;jCnoxhpjDD}c`Gv^d#wSs=haeYFtIeS_T#m$OYK3`X(|J*g3_9|E?~1*BFlqk3q@HHWLwt-llJUX5&JkS>rE$V+-PK;s_UhZh?7c~9sA25Gl$+?zh1_A`E_%2f>Dr<>SAIDDxF1Czsw<nDFcoa^|a6BqEAWEl{&`%ZaC?~15rdF87W)2bdEjYTYRvjTZfWf~J;Ly1&~Y>j8{8;*{Iyl6FZGOD-Fv|7u8-rdZq06k78;OSx!Qp6I(aPKUHX`E07g8v|$5(cDSD6G*4$#Y4%KtIF)c$|={vs*lqOAJ&tnWcSbddawDs@es&a85`213PHPEewm83|;o%<D#65#{*ldyLV5bEj6Lh?9QCfq+$Bt&(M4go`xXl^~-J#!Ru$7A3FE0M<v4@4lGS8tESeAJF}eK-+}ud<%!WJQWHd@t0{x4kxySR_GR)+#EFnWq`<8vbnJK{Jb?&uoU$dZ+eueWdP%ie(`yAX;SXN{M>6~yYL&^Ipn3PwVPc9R*50x?Xx#1kKEqw8+PT<@F7{H@wOfM}yW$9?zC3Z%t}aGqDeRhhU(DR~Wa2GpeDrf{s_S0^Ypf^9+~-X1`bzp#G0CQZ5uIRdBr!MLZ`X1gK22I1VH-C0uEddN{1P(!sRUhKLx1ovS&x#Mc;84yq^l2;;NAWMDfEoXj3=jk!>@nuH1O@c#w6d_#j}7^GACXvvNr<MP}zfK0yo;J95c(~vqxP=PIi5^sD3knW{gYYkj;#4Tj5|lHgW|}1TWD~xFVK~0wqryJ?LBz(9%HZP{Pcxw@VBs#~B<+twv<q)$XUm2#&09K)NOpu`K-pndkywT_W+^E}kqQA6jkr=aU_p-iiAmZ1)qKR4!KjjNmcF4r}CW>R{a?Or8Vuh)U(5@Nmm{z)NF3L4t&U8(ekJle6pqOz?|>#Wrv>hjk?`b(;_Ns$SX7JFSk*1@mM=MiRo7HGc5iaw-{93weWN>*8}{l?Va=LPR~{5GDgUrsZ)U05a4Gh!!y2(#-P3vNp!G8LbTNH6SO`3)qg5jf=@<I`^dc&69a_f42yuMY7V8egwABnTFc2S)Cjtm(W=Vjdv#0;V*7&?%5-I_2j1d@2gA%-B{%C{Uxzbg6omb>1Jcs8=@^)3pGoMnO-u$+|_Rm?>p)+ZDu4LG&A16X-7uvkiovc>}taF-P>O?6>9Xzgi8GrT-Q4UqnfC}`p8%_yhZ2U_a!o4iOegePKPPER$cMc^X1nuV-PLN#}a?{*|nEVQ)U5>*g5pl){i~rAJN&s2uD_w^da`+2as%A(`y~eGBWZoP8JoDpmQxMdNbQqR-)w$h*}`mt7bDI%=U#IcbQFQcdDrVi_d3+DuVX9s0JPbG;2JRy2X7{5BpVhC#*g}1K8NZ867(5kBYK5iF5r(fanH<^}?QiPf<y;u?vLAX)cKPLR!6R?nH@yIL7>{#XT9qfZX+#_8tb4(0Z72Yj<p9qoJocU~-*}KkCodgK-$^{CG1GZv!K(w=35F8Jv4$%N{dgOGm06RxihwnQ8JvnzTG{hE!3CweZW!t|f!=!Lxp0cn<|7h5jwSQZ?TWhNM^6PK}!sG)ILtkC9dZLb{!F;FCBecp_n5e^1VS=Z?~IhEfFB#d$9$@U6sDa>7Et5j<KwS+%Gn&PjW{*dq&g?1B;V6Q8bP{z<l{G@#5%FS=Zdob)EAgz8?$xKJej4g=OSSFNjK@>_E7?|iFx)F}wBDp3nI$L`sZApR4gd^=0s&5u_j?#&T#72i^Sj<5g21X$4'),format=2))
+import json,os,urllib.request as R
+M=0xFFFFFFFF;A=0x1010101;E=0x0F0F0F0F;O=M^E;H=A*128
+S=[lambda x:((x&E&~A)<<3|(x&O)<<4)&M,lambda x:((x&E)<<4|(x&O&~H)<<5)&M,lambda x:(x&E&~A)>>5|(x&O)>>4,lambda x:(x&E)>>4|(x&O&~H)>>3]
+D=((),(0,1),(0,1,2,3),(2,3),(0,1,2,3));W=((1,2),(3,4));P=(1,2,3,4)
+HM=[-1,8,4,8,0,0,0,-1,1,5,5,2,4,7,7,3,6,10,10,7,11,14,14,10,15,16,16,16,0,0,0,-1];HK=[-6,0,3,-3,0,6,3,-3,0,6,9,3,6,12,9,3,3,9,12,6,3,9,6,0,-3,3,6,0,-3,3,0,-6]
+V=[0,[100+x for x in HM],[290+x for x in HK],[-(100+x)for x in HM[::-1]],[-(290+x)for x in HK]];m=[0,100,290,-100,-290]
+def B(x):
+	while x:y=x&-x;x^=y;yield y.bit_length()-1
+def F(b,i):return next(p for p in P if b[p]>>i&1)
+def Q(b):return b[1]|b[2]|b[3]|b[4]
+def L(f,z):return f(1<<z).bit_length()-1
+def J(b,i,p,s,P,R):
+	g=0
+	for d in D[p]:
+		lb=S[d](S[d](1<<i)&(b[W[1-s][0]]|b[W[1-s][1]]))&~Q(b)&M
+		if lb:
+			l=lb.bit_length()-1;m=S[3-d](lb).bit_length()-1;g=1;t=F(b,m);b[p]&=~(1<<i);b[t]&=~(1<<m);b[p]|=1<<l;P.append(l)
+			if p&1 and l//4==7*(p==1):R.append(tuple(P))
+			else:J(b,l,p,s,P,R)
+			P.pop();b[p]&=~(1<<l);b[t]|=1<<m;b[p]|=1<<i
+	if not g and len(P)>1:R.append(tuple(P))
+def G(b,s):
+	e=~Q(b)&M;C=[];T=[]
+	for p in W[s]:
+		for d in D[p]:
+			y=S[d](b[p]);r=S[3-d]
+			for z in B(y&e):T.append((L(r,z),z))
+			for z in B(S[d](y&(b[W[1-s][0]]|b[W[1-s][1]]))&e):
+				m=L(r,z);q=L(r,m);t=F(b,m);b[p]&=~(1<<q);b[t]&=~(1<<m);b[p]|=1<<z
+				if p&1 and z//4==7*(p==1):C.append((q,z))
+				else:J(b,z,p,s,[q,z],C)
+				b[p]&=~(1<<z);b[t]|=1<<m;b[p]|=1<<q
+	return C or T,bool(C)
+def N(x):return S[0](x)|S[1](x)|S[2](x)|S[3](x)
+def AP(b,mv):
+	st=mv[0];p=F(b,st);tk=[];pv=st;b[p]&=~(1<<st)
+	for sq in mv[1:]:
+		if abs(sq//4-pv//4)==2:
+			m=(N(1<<pv)&N(1<<sq)).bit_length()-1;tp=F(b,m);tk.append((m,tp));b[tp]&=~(1<<m)
+		pv=sq
+	en=mv[-1];cw=p&1 and en//4==7*(p==1);np=p+1 if cw else p
+	b[np]|=1<<en
+	return tk,cw
+def u(b,mv,z):
+	en=mv[-1];np=F(b,en);p=np-1 if z[1]else np
+	b[np]&=~(1<<en);b[p]|=1<<mv[0]
+	for m,tp in z[0]:b[tp]|=1<<m
+I=1000000;T={};h=[0]*1024;ND=0;AB=Exception
+def K(b,s):return b[1]|b[2]<<32|b[3]<<64|b[4]<<96|s<<128
+def order(b,s,M,ic,d):
+	t=T.get(K(b,s));tm=t[3]if t else None
+	if ic:M.sort(key=len,reverse=True)
+	elif d>2 or tm is not None:M.sort(key=lambda m:-h[m[0]*32+m[1]])
+	if tm is not None and tm in M:M.remove(tm);M.insert(0,tm)
+	return M
+def EV(b):
+	e=sum(V[p][i]for p in P for i in B(b[p]));q=sum(m[p]*b[p].bit_count()for p in P)
+	return e+int(q*(24-Q(b).bit_count())/96)
+def X(b,s,d,a,bt,n,y,g):
+	global ND;ND+=1
+	if ND>g:raise AB
+	if n>=40:return 0
+	k=K(b,s);t=T.get(k)
+	if t and d>0 and t[0]>=d and y>0:
+		v,f=t[1],t[2]
+		if f==0:return v
+		if f==1:a=max(a,v)
+		else:bt=min(bt,v)
+		if a>=bt:return v
+	M,ic=G(b,s)
+	if d<=0 and not ic:
+		e=EV(b)
+		if n>=20 and abs(e)>=40:e-=(2*(e>0)-1)*(n-20)*3
+		return e if s==0 else-e
+	if not M:return y-100000
+	if d<=0:d=1
+	M=order(b,s,M,ic,d)
+	bs=-I;bm=M[0];A=a;f1=1
+	for mv in M:
+		z=AP(b,mv);R=lambda u,w:-X(b,1-s,d-1,u,w,n+(not z[0]),y+1,g)
+		if f1:v=R(-bt,-A);f1=0
+		else:
+			v=R(-A-1,-A)
+			if A<v<bt:v=R(-bt,-A)
+		u(b,mv,z)
+		if v>bs:bs,bm=v,mv
+		if v>A:A=v
+		if A>=bt:
+			if not z[0]:h[mv[0]*32+mv[1]]+=d*d
+			break
+	T[k]=(d,bs,(bs>=bt)+2*(bs<=a),bm)
+	return bs
+def Z(p,b):
+	return json.load(R.urlopen(R.Request(os.getenv("MAKEFUN_ENV_URL")+p,data=json.dumps(b).encode(),headers={"content-type":"application/json"})))
+def Y(s):
+	global ND;t=s.split();b=[0]*5
+	for i in range(32):b[".bBwW".index(t[0][i])]|=1<<i
+	sd=t[1]!="b";n=int(t[2]);ND=0;g=(7000,11000,32000)[(Q(b).bit_count()<=15)+(Q(b).bit_count()<=8)];M,ic=G(b,sd);bs=M[0];g*=len(M)>1
+	for d in range(1,99999):
+		try:
+			a=-I;bv=-I;M,ic=G(b,sd);M=order(b,sd,M,ic,99)
+			for mv in M:
+				z=AP(b,mv);v=-X(b,1-sd,d-1,-I,-a,n+(not z[0]),1,g);u(b,mv,z)
+				if v>bv:bv,bm=v,mv
+				if v>a:a=v
+		except AB:break
+		bs=bm
+		if abs(bv)>99000 or ND>=g:break
+	return "".join("abcdefgh"[(s%4)*2+(s//4&1)]+str(s//4+1)for s in bs)
+while 1:
+	g=Z("/game",{})
+	if g["status"]=="done":break
+	while g["status"]=="your_move":g=Z("/move",{"game":g["game"],"move":Y(g["position"])})
