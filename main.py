@@ -81,7 +81,7 @@ def TX(u,c):
 def SC(b,w,k,s,q,g):
  v,_=GN(b,w,k,s)
  if len(v)==1:return v[0]
- n=(b|w).bit_count();C=(7,10,15,21)[(n<20)+(n<12)+(n<6)]*1000
+ n=(b|w).bit_count();C=(11,15,22,32)[(n<20)+(n<12)+(n<6)]*1000
  if len(TT)>2**18:TT.clear()
  G[0]=0;G[2]=0;B=v[0];r=[(m,0) for m in v]
  for d in range(64):
